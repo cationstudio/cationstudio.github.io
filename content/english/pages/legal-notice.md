@@ -9,7 +9,7 @@ draft: false
 ---
 
 Julian Bauer<br>
-cationstudio<br>
+cation.studio<br>
 Marienweg 21<br>
 94086 Bad Griesbach i. Rottal<br>
 GERMANY
@@ -17,7 +17,7 @@ GERMANY
 ### Contact
 
 Phone: +49(0)1752169240<br>
-E-Mail: julian.bauer(at)cation.studio
+E-Mail: hello(at)cation.studio
 
 ### VAT ID
 VAT ID according to § 27a UStG:
