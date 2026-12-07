@@ -1,0 +1,164 @@
+{{/*
+  Order page of a paid app (front matter: app, app_page, eula). Prices and the Paddle account come from
+  data/paddle.toml, chosen by site.Params.paddleenv. The license page in YouTrack opens this page with
+  ?instance=<YouTrack instance ID>&users=<user count>&renew=<license ID>; the checkout passes these to Paddle
+  as custom data, so the license key can be issued without asking back. Without a Paddle token (live account
+  not approved yet), the page offers ordering by e-mail instead.
+*/}}
+{{ define "main" }}
+  {{ $env := site.Params.paddleenv | default "production" }}
+  {{ $account := index site.Data.paddle $env }}
+  {{ $app := index $account.apps .Params.app }}
+  {{ $tiers := $app.tiers | default slice }}
+  {{ $online := and $account.token (gt (len $tiers) 0) }}
+  {{ $hasMonthly := false }}
+  {{ range $tiers }}{{ if .month }}{{ $hasMonthly = true }}{{ end }}{{ end }}
+
+
+  <section class="section pt-14">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-8 md:col-10">
+          <p class="text-primary dark:text-darkmode-primary mb-3 font-semibold uppercase">
+            <a href="{{ .Params.app_page | relURL }}">Article Review for YouTrack</a>
+          </p>
+          <h1 class="mb-4 text-h3 lg:text-h1">{{ .Title }}</h1>
+          <p class="mb-10 text-lg">
+            Free for up to 10 users. Larger teams choose the tier that covers all users of their YouTrack instance.
+            The license key arrives by e-mail and is entered under
+            <em>Administration → Integrations → Article Review</em>.
+          </p>
+
+          {{ if eq $env "sandbox" }}
+            <p class="mb-8 rounded border border-amber-500 bg-amber-50 px-4 py-3 text-amber-900 dark:bg-transparent dark:text-amber-300">
+              Test page: payments use the Paddle sandbox, nothing is charged. Test card 4242 4242 4242 4242, any
+              future date, any CVC.
+            </p>
+          {{ end }}
+
+          <form id="order" class="space-y-10" data-online="{{ $online }}" data-env="{{ $env }}" data-token="{{ $account.token }}" data-app="{{ .Params.app }}" novalidate>
+            <!-- Instance -->
+            <fieldset>
+              <legend class="h4 mb-2">Your YouTrack</legend>
+              <p class="mb-6">
+                Shown in YouTrack under <em>Administration → Integrations → Article Review</em> (“Buy license”
+                fills them in).
+              </p>
+              <div class="row">
+                <div class="md:col-8 mb-6">
+                  <label for="instance" class="mb-2 block font-semibold">Instance ID</label>
+                  <input id="instance" name="instance" class="form-input font-mono" autocomplete="off" spellcheck="false" placeholder="e.g. 70bebed5-8660-46be-b471-fb0d8aed5385" aria-describedby="instance-hint" />
+                  <p id="instance-hint" class="mt-2 text-sm">
+                    The key works only in this instance. YouTrack before 2026.3 shows no instance ID: leave it empty,
+                    we will ask for your YouTrack license name.
+                  </p>
+                </div>
+                <div class="md:col-4 mb-6">
+                  <label for="users" class="mb-2 block font-semibold">Users</label>
+                  <input id="users" name="users" type="number" min="1" step="1" inputmode="numeric" class="form-input" aria-describedby="users-hint" />
+                  <p id="users-hint" class="mt-2 text-sm">All users of the instance.</p>
+                </div>
+              </div>
+              <p id="renewal" class="hidden rounded bg-theme-light px-4 py-3 dark:bg-darkmode-theme-light">
+                Renewal or upgrade of license <code id="renewal-id"></code>: the new key replaces the current one.
+              </p>
+            </fieldset>
+
+            <!-- Tier -->
+            <fieldset>
+              <legend class="h4 mb-2">License</legend>
+              {{ if $hasMonthly }}
+                <div class="mb-6 inline-flex rounded border border-border p-1 dark:border-darkmode-border" role="radiogroup" aria-label="Billing period">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="period" value="year" class="peer sr-only" checked />
+                    <span class="block rounded px-4 py-1.5 peer-checked:bg-primary peer-checked:text-white dark:peer-checked:bg-darkmode-primary dark:peer-checked:text-dark peer-focus-visible:ring-2 peer-focus-visible:ring-primary">Yearly</span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="period" value="month" class="peer sr-only" />
+                    <span class="block rounded px-4 py-1.5 peer-checked:bg-primary peer-checked:text-white dark:peer-checked:bg-darkmode-primary dark:peer-checked:text-dark peer-focus-visible:ring-2 peer-focus-visible:ring-primary">Monthly</span>
+                  </label>
+                </div>
+              {{ end }}
+
+              {{ if $online }}
+                <ul class="space-y-3" id="tiers">
+                  {{ range $tiers }}
+                    <li data-users="{{ .users }}" data-year="{{ .year }}" data-month="{{ .month }}">
+                      <label class="flex cursor-pointer items-center gap-4 rounded border border-border px-5 py-4 has-[:checked]:border-primary has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50 dark:border-darkmode-border dark:has-[:checked]:border-darkmode-primary">
+                        <input type="radio" name="tier" value="{{ .users }}" class="text-primary focus:ring-primary" />
+                        <span class="flex-1">
+                          <span class="block font-semibold">Up to {{ .users }} users</span>
+                          <span class="tier-note block text-sm"></span>
+                        </span>
+                        <span class="tier-price whitespace-nowrap font-semibold" aria-live="polite"></span>
+                      </label>
+                    </li>
+                  {{ end }}
+                </ul>
+                <p id="period-hint" class="mt-4 hidden">
+                  Monthly billing is not available for this number of users. Please choose yearly billing.
+                </p>
+                <p id="too-many" class="mt-4 hidden">
+                  More than {{ (index (last 1 $tiers) 0).users }} users?
+                  <a class="underline" href="mailto:hello@cation.studio?subject=Article%20Review%20license">Write to us</a>
+                  for a quote.
+                </p>
+                <p class="mt-4 text-sm">
+                  Prices exclude VAT; it is added at checkout where it applies. With a VAT ID, businesses in the EU pay
+                  no VAT (reverse charge).
+                </p>
+              {{ end }}
+            </fieldset>
+
+            <!-- Order -->
+            <div>
+              <p id="error" class="mb-4 hidden text-red-600 dark:text-red-400" role="alert"></p>
+              {{ if $online }}
+                <button type="submit" class="btn btn-primary">
+                  Continue to checkout <i class="fa fa-arrow-right pl-2"></i>
+                </button>
+                <p class="mt-6 text-sm">
+                  Our order process is conducted by our online reseller <a class="underline" href="https://www.paddle.com" target="_blank" rel="noopener">Paddle.com</a>.
+                  Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries
+                  and handles returns.
+                </p>
+              {{ else }}
+                <a id="mail-order" class="btn btn-primary" href="mailto:hello@cation.studio?subject=Article%20Review%20license">
+                  Order by e-mail <i class="fa fa-envelope pl-2"></i>
+                </a>
+                <p class="mt-4">
+                  Online payment opens soon. Until then, send us your instance ID and user count; you get an invoice and
+                  your license key by e-mail.
+                </p>
+              {{ end }}
+              {{ with .Params.eula }}
+                <p class="mt-4 text-sm">
+                  The license is granted under the
+                  <a class="underline" href="{{ . | relURL }}">End User License Agreement</a>.
+                </p>
+              {{ end }}
+            </div>
+          </form>
+
+          <div id="thanks" class="hidden" tabindex="-1">
+            <h2 class="h3 mb-4">Thank you for your order</h2>
+            <p class="mb-4 text-lg">
+              Paddle sends the receipt. Your license key follows by e-mail within one business day.
+            </p>
+            <p>
+              Enter it in YouTrack under <em>Administration → Integrations → Article Review</em> → “Enter license
+              key”. Questions: <a class="underline" href="mailto:hello@cation.studio">hello@cation.studio</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ if $online }}
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  {{ end }}
+  {{ $script := resources.Get "js/order.js" }}
+  {{ if hugo.IsProduction }}{{ $script = $script | minify | fingerprint }}{{ end }}
+  <script src="{{ $script.RelPermalink }}" {{ with $script.Data.Integrity }}integrity="{{ . }}" crossorigin="anonymous"{{ end }}></script>
+{{ end }}

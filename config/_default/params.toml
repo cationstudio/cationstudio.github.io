@@ -26,6 +26,9 @@ google_tag_manager = "" # example: G-XXXXXXXXXX
 google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>"
 custom_script = ""
+# Paddle account for the order pages (data/paddle.toml): "production" or "sandbox".
+# scripts/cloudflare-build.sh sets it per branch (HUGO_PARAMS_PADDLEENV).
+paddleenv = "production"
 # copyright
 copyright = "© [cation.studio](https://cation.studio) <script>document.write(new Date().getFullYear())</script>"
 
