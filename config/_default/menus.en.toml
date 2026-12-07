@@ -24,6 +24,16 @@ url = "/privacy-policy"
 weight = 2
 
 [[footer]]
+name = "Terms and Conditions"
+url = "/terms"
+weight = 3
+
+[[footer]]
+name = "Refund Policy"
+url = "/refund-policy"
+weight = 4
+
+[[footer]]
 name = "Legal Terms"
 url = "/legal/"
-weight = 3
+weight = 5

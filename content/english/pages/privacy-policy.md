@@ -31,7 +31,7 @@ We are not required to appoint a data protection officer.
 
 - This website does **not** use cookies, tracking, analytics, advertising or social media plugins.
 - Fonts, scripts and stylesheets are served from our own domain. Your browser does not connect to Google Fonts or similar third-party services when you view this website.
-- We only process personal data where this is technically necessary to deliver the website, or when you contact us.
+- We only process personal data where this is technically necessary to deliver the website, when you contact us, or when you buy one of our Products (payment is handled by Paddle, see section 7).
 
 ### 3. Hosting and server log files
 
@@ -70,11 +70,23 @@ We delete this data once your request has been fully handled, unless statutory r
 
 This website contains links to external websites, for example to the JetBrains Marketplace, GitHub or Freepik. These links are plain hyperlinks: no data is sent to these providers until you click a link. Once you follow a link, the privacy policy of the respective provider applies.
 
-### 7. Our YouTrack apps and JetBrains plugins
+### 7. Purchases via Paddle
 
-Our apps and plugins are distributed via the [JetBrains Marketplace](https://plugins.jetbrains.com/). Purchases, licensing and installation are handled by JetBrains s.r.o.; see the [JetBrains Privacy Policy](https://www.jetbrains.com/legal/docs/privacy/privacy/). Information on how an individual app handles data can be found on its product page (for example, the QR Code app generates everything in your browser and sends no data outside your YouTrack site).
+For purchases of our Products on this website we use **Paddle.com Market Limited**, Judd House, 18-29 Mora Street, London EC1V 8BT, United Kingdom ("Paddle"). Paddle acts as our reseller and Merchant of Record: it concludes the purchase contract with you, processes the payment, issues the invoice and collects applicable taxes.
 
-### 8. Your rights
+When you open the checkout or buy a Product, Paddle processes in particular your name, e-mail address, billing address, country, VAT ID (if provided), payment data, IP address and order details. Paddle processes this data as an independent controller for payment processing, fraud prevention, tax and accounting purposes. Paddle shares with us the data we need to provide the Product and support you, such as your name, e-mail address, country, order details and license or subscription status. We do not receive your full payment card details.
+
+**Legal basis:** Art. 6(1)(b) GDPR (performance of the contract), Art. 6(1)(c) GDPR (statutory obligations, for example tax and commercial retention periods) and Art. 6(1)(f) GDPR (our legitimate interest in fraud prevention).
+
+The United Kingdom is covered by an adequacy decision of the European Commission (Art. 45 GDPR). Paddle may use further service providers, for example payment providers, some of which may be located outside the EU/EEA. More information: [Paddle Privacy Policy](https://www.paddle.com/legal/privacy).
+
+We keep order data that we receive from Paddle for as long as necessary to provide the Product and support, and beyond that only as long as statutory retention obligations require (generally up to 10 years under German commercial and tax law).
+
+### 8. JetBrains Marketplace
+
+Some of our apps and plugins are distributed via the [JetBrains Marketplace](https://plugins.jetbrains.com/). Purchases, licensing and installation there are handled by JetBrains s.r.o.; see the [JetBrains Privacy Policy](https://www.jetbrains.com/legal/docs/privacy/privacy/). Information on how an individual app handles data can be found on its product page (for example, the QR Code app generates everything in your browser and sends no data outside your YouTrack site).
+
+### 9. Your rights
 
 Under the GDPR you have the following rights regarding your personal data:
 
@@ -97,10 +109,10 @@ Promenade 18<br>
 GERMANY<br>
 [www.lda.bayern.de](https://www.lda.bayern.de)
 
-### 9. Security
+### 10. Security
 
 This website is delivered exclusively over an encrypted connection (HTTPS/TLS).
 
-### 10. Changes to this privacy policy
+### 11. Changes to this privacy policy
 
 We may update this privacy policy when our website or the legal requirements change. The current version is always available on this page.
