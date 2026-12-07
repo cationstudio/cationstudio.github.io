@@ -19,6 +19,11 @@ url = "/legal-notice"
 weight = 1
 
 [[footer]]
+name = "Privacy Policy"
+url = "/privacy-policy"
+weight = 2
+
+[[footer]]
 name = "Legal Terms"
 url = "/legal/"
-weight = 2
+weight = 3
