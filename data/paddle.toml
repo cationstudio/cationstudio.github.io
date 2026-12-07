@@ -10,13 +10,14 @@ token = "test_8264d5f83ae620ef803119d96c2"
 [production]
 token = ""
 
-# Prices per app and account. Each tier: highest user count it covers and the Paddle price IDs per billing period.
+# Prices per app and account. Each tier: highest user count it covers and the Paddle price IDs per license period.
+# One-time prices (no billing cycle in Paddle), so nothing renews automatically: customers renew on the order page.
 [sandbox.apps.article-review]
 tiers = [
-  { users = 25, year = "pri_01m98y64akkggrbrp8ea61swac", month = "pri_01m98y64v2s3sv1556ah40v1ed" },
-  { users = 50, year = "pri_01m98y64fbjjsevghch1fjg35v" },
-  { users = 100, year = "pri_01m98y64kdnz153q2nqpb3zx52" },
-  { users = 250, year = "pri_01m98y64q5werxg6qd1r25f9dt" },
+  { users = 25, year = "pri_01m996fjngb5vte946hrx9vhh4", month = "pri_01m996fk6b4psvzemwh86xzecm" },
+  { users = 50, year = "pri_01m996fjszwb5mz65bj3c45qnr" },
+  { users = 100, year = "pri_01m996fjxv9prw6f9yqs50fbka" },
+  { users = 250, year = "pri_01m996fk1w4dze0e7vrep00gq5" },
 ]
 
 [production.apps.article-review]

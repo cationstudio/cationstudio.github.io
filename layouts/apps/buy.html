@@ -71,11 +71,11 @@
                 <div class="mb-6 inline-flex rounded border border-border p-1 dark:border-darkmode-border" role="radiogroup" aria-label="Billing period">
                   <label class="cursor-pointer">
                     <input type="radio" name="period" value="year" class="peer sr-only" checked />
-                    <span class="block rounded px-4 py-1.5 peer-checked:bg-primary peer-checked:text-white dark:peer-checked:bg-darkmode-primary dark:peer-checked:text-dark peer-focus-visible:ring-2 peer-focus-visible:ring-primary">Yearly</span>
+                    <span class="block rounded px-4 py-1.5 peer-checked:bg-primary peer-checked:text-white dark:peer-checked:bg-darkmode-primary dark:peer-checked:text-dark peer-focus-visible:ring-2 peer-focus-visible:ring-primary">1 year</span>
                   </label>
                   <label class="cursor-pointer">
                     <input type="radio" name="period" value="month" class="peer sr-only" />
-                    <span class="block rounded px-4 py-1.5 peer-checked:bg-primary peer-checked:text-white dark:peer-checked:bg-darkmode-primary dark:peer-checked:text-dark peer-focus-visible:ring-2 peer-focus-visible:ring-primary">Monthly</span>
+                    <span class="block rounded px-4 py-1.5 peer-checked:bg-primary peer-checked:text-white dark:peer-checked:bg-darkmode-primary dark:peer-checked:text-dark peer-focus-visible:ring-2 peer-focus-visible:ring-primary">1 month</span>
                   </label>
                 </div>
               {{ end }}
@@ -96,12 +96,16 @@
                   {{ end }}
                 </ul>
                 <p id="period-hint" class="mt-4 hidden">
-                  Monthly billing is not available for this number of users. Please choose yearly billing.
+                  A 1-month license is not available for this number of users. Please choose 1 year.
                 </p>
                 <p id="too-many" class="mt-4 hidden">
                   More than {{ (index (last 1 $tiers) 0).users }} users?
                   <a class="underline" href="mailto:hello@cation.studio?subject=Article%20Review%20license">Write to us</a>
                   for a quote.
+                </p>
+                <p class="mt-4">
+                  One-time payment, no subscription: the license ends after the period and does not renew
+                  automatically. To renew, click <b>Renew or extend license</b> under Administration > Integrations > Article Review in YouTrack.
                 </p>
                 <p class="mt-4 text-sm">
                   Prices exclude VAT; it is added at checkout where it applies. With a VAT ID, businesses in the EU pay

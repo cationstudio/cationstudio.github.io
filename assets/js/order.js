@@ -53,7 +53,7 @@
       var tooSmall = n > max;
       var priced = Boolean(item.dataset[p]);
       radio.disabled = tooSmall || !priced;
-      note.textContent = tooSmall ? "Fewer than your " + n + " users" : priced ? "" : "Only yearly";
+      note.textContent = tooSmall ? "Fewer than your " + n + " users" : priced ? "" : "Only 1 year";
       if (!radio.disabled && !fitting) {
         fitting = radio;
       }
@@ -72,7 +72,7 @@
     if (tooMany) {
       tooMany.classList.toggle("hidden", n <= largest);
     }
-    // Monthly billing may not exist for larger tiers: point to yearly billing instead.
+    // 1-month licenses may not exist for larger tiers: point to 1 year instead.
     var periodHint = document.getElementById("period-hint");
     if (periodHint) {
       periodHint.classList.toggle("hidden", Boolean(fitting) || n > largest || n === 0);
@@ -178,7 +178,7 @@
           });
           if (item) {
             item.querySelector(".tier-price").textContent =
-              line.formattedTotals.subtotal + (p === "month" ? " / month" : " / year");
+              line.formattedTotals.subtotal + (p === "month" ? " for 1 month" : " for 1 year");
           }
         });
       })
@@ -214,6 +214,7 @@
         instanceId: id || null,
         users: userCount(),
         tierUsers: price.users,
+        period: period(),
         renewLicenseId: renewId || null,
       },
       settings: {displayMode: "overlay", theme: dark ? "dark" : "light", locale: "en"},
