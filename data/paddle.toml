@@ -1,0 +1,24 @@
+# Paddle (merchant of record) for license sales. Notion: "Paddle: Verkauf der YouTrack-Apps".
+# Which account a build uses comes from the site param `paddleenv` (set by scripts/cloudflare-build.sh):
+# preview builds (test.cation.studio) use the sandbox, production uses the live account.
+# Client-side tokens are public by design (they only open checkouts); API keys never go here.
+
+[sandbox]
+token = "test_8264d5f83ae620ef803119d96c2"
+
+# Live account: not approved yet. Without a token the order pages ask customers to order by e-mail.
+[production]
+token = ""
+
+# Prices per app and account. Each tier: highest user count it covers and the Paddle price IDs per license period.
+# One-time prices (no billing cycle in Paddle), so nothing renews automatically: customers renew on the order page.
+[sandbox.apps.article-review]
+tiers = [
+  { users = 25, year = "pri_01m996fjngb5vte946hrx9vhh4", month = "pri_01m996fk6b4psvzemwh86xzecm" },
+  { users = 50, year = "pri_01m996fjszwb5mz65bj3c45qnr" },
+  { users = 100, year = "pri_01m996fjxv9prw6f9yqs50fbka" },
+  { users = 250, year = "pri_01m996fk1w4dze0e7vrep00gq5" },
+]
+
+[production.apps.article-review]
+tiers = []

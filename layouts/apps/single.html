@@ -19,16 +19,30 @@
               <li><i class="fa fa-circle-check pr-1"></i> {{ . }}</li>
             {{ end }}
           </ul>
-          {{ with .Params.marketplace_url }}
-            <a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener">
-              Get it on JetBrains Marketplace
-              <i class="fa fa-arrow-right pl-2"></i>
-            </a>
-          {{ else }}
-            <span class="btn btn-outline-primary cursor-default">
-              Coming soon to JetBrains Marketplace
-            </span>
-          {{ end }}
+          <div class="flex flex-wrap justify-center gap-4">
+            {{ with .Params.marketplace_url }}
+              <a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener">
+                Get it on JetBrains Marketplace
+                <i class="fa fa-arrow-right pl-2"></i>
+              </a>
+            {{ else }}
+              <span class="btn btn-outline-primary cursor-default">
+                Coming soon to JetBrains Marketplace
+              </span>
+            {{ end }}
+            {{/* Paid apps: the order page (layouts/apps/buy.html) */}}
+            {{ with .Params.buy_url }}
+              <a
+                class="btn {{ if $.Params.marketplace_url }}
+                  btn-outline-primary
+                {{ else }}
+                  btn-primary
+                {{ end }}"
+                href="{{ . | relURL }}">
+                Buy a license
+              </a>
+            {{ end }}
+          </div>
         </div>
         {{ with .Params.image }}
           <div class="col-12">
