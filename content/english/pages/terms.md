@@ -10,7 +10,7 @@ draft: false
 
 _Last updated: December 7, 2026_
 
-These terms and conditions apply to all software products, licenses and subscriptions ("Products") offered by cation.studio and purchased via this website.
+These terms and conditions apply to all software products and licenses ("Products") offered by cation.studio and purchased via this website.
 
 ### 1. Seller
 
@@ -38,11 +38,11 @@ Products purchased through the [JetBrains Marketplace](https://plugins.jetbrains
 
 ### 4. License
 
-Upon payment you receive a non-exclusive, non-transferable right to use the Product for the purchased term and scope (for example number of users or instances), as described on the product page or in your order confirmation. You may not resell, sublicense, decompile or modify the Product, except where permitted by mandatory law.
+Upon payment you receive a non-exclusive, non-transferable right to use the Product for the purchased license period and scope (for example the YouTrack instance and number of users), as described on the order page or in your order confirmation. You may not resell, sublicense, decompile or modify the Product, except where permitted by mandatory law. In addition, the end user license agreement linked on the order page applies.
 
-### 5. Subscriptions
+### 5. One-time payment, no subscription
 
-Subscriptions renew automatically at the end of each billing period unless cancelled. You can cancel at any time with effect from the end of the current billing period, either via the link in your Paddle receipt e-mail, via [paddle.net](https://paddle.net) or by contacting us.
+All licenses are sold as a one-time payment for a fixed license period. There is no subscription: the license ends at the end of the period and does **not** renew automatically. You will not be charged again unless you place a new order to renew or extend your license.
 
 ### 6. Refunds
 

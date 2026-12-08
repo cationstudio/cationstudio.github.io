@@ -6,7 +6,7 @@
 #   Build output directory: public
 #
 # Production branch (main)  -> cation.studio
-# Every other branch        -> preview (e.g. test.<project>.pages.dev), never indexed
+# Every other branch        -> preview (<branch>.cation-studio.pages.dev, test also test.cation.studio), never indexed
 set -euo pipefail
 
 PRODUCTION_BRANCH="${PRODUCTION_BRANCH:-main}"

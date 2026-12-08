@@ -12,7 +12,7 @@ _Last updated: December 7, 2026_
 
 ### 14-day money-back guarantee
 
-If you are not satisfied with a purchase, you can request a full refund within **14 days** of the purchase date. This applies to one-time purchases as well as to the first payment and every renewal payment of a subscription. You do not need to give a reason.
+If you are not satisfied with a purchase, you can request a full refund within **14 days** of the purchase date. This applies to every order, including orders that renew or extend an existing license. You do not need to give a reason. When a purchase is refunded, the license key issued for it becomes invalid.
 
 ### How to request a refund
 
@@ -24,9 +24,9 @@ Our order process is conducted by our online reseller Paddle.com. Paddle.com is 
 
 Refunds are issued to the original payment method. Depending on your bank or payment provider, it may take several days for the amount to appear on your account.
 
-### Cancelling a subscription
+### No subscriptions
 
-You can cancel a subscription at any time via the link in your Paddle receipt e-mail, via [paddle.net](https://paddle.net) or by contacting us. Your subscription then remains active until the end of the current billing period and will not renew.
+All our licenses are one-time payments for a fixed license period. Nothing renews automatically, so there is nothing to cancel: the license simply ends at the end of the period.
 
 ### Statutory rights
 

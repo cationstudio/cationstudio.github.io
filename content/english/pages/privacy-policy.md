@@ -29,8 +29,8 @@ We are not required to appoint a data protection officer.
 
 ### 2. Overview
 
-- This website does **not** use cookies, tracking, analytics, advertising or social media plugins.
-- Fonts, scripts and stylesheets are served from our own domain. Your browser does not connect to Google Fonts or similar third-party services when you view this website.
+- This website does **not** use tracking, analytics, advertising or social media plugins, and we set no cookies. Only the Paddle checkout on our order pages may store information in your browser (see section 7).
+- Fonts, scripts and stylesheets are served from our own domain. Your browser does not connect to Google Fonts or similar third-party services when you view this website. The only exception are our order pages, which load the Paddle checkout (see section 7).
 - We only process personal data where this is technically necessary to deliver the website, when you contact us, or when you buy one of our Products (payment is handled by Paddle, see section 7).
 
 ### 3. Hosting and server log files
@@ -74,7 +74,9 @@ This website contains links to external websites, for example to the JetBrains M
 
 For purchases of our Products on this website we use **Paddle.com Market Limited**, Judd House, 18-29 Mora Street, London EC1V 8BT, United Kingdom ("Paddle"). Paddle acts as our reseller and Merchant of Record: it concludes the purchase contract with you, processes the payment, issues the invoice and collects applicable taxes.
 
-When you open the checkout or buy a Product, Paddle processes in particular your name, e-mail address, billing address, country, VAT ID (if provided), payment data, IP address and order details. Paddle processes this data as an independent controller for payment processing, fraud prevention, tax and accounting purposes. Paddle shares with us the data we need to provide the Product and support you, such as your name, e-mail address, country, order details and license or subscription status. We do not receive your full payment card details.
+**Order pages:** Our order pages (for example "Buy Article Review") load the script Paddle.js from Paddle's servers (cdn.paddle.com) so that the checkout can be opened. When you open such a page, your browser therefore connects to Paddle and transmits technical data such as your IP address, browser information and the page address. Paddle may store information in your browser (for example cookies or local storage) that is necessary to run the checkout and to prevent fraud. Our other pages do not load Paddle.js. Legal basis: Art. 6(1)(b) GDPR (steps prior to entering into a contract at your request) and § 25(2) No. 2 TDDDG.
+
+**Checkout and purchase:** When you open the checkout or buy a Product, Paddle processes in particular your name, e-mail address, billing address, country, VAT ID (if provided), payment data, IP address and order details. Paddle processes this data as an independent controller for payment processing, fraud prevention, tax and accounting purposes. Paddle shares with us the data we need to provide the Product and support you, such as your name, e-mail address, country, order details and license status. We do not receive your full payment card details.
 
 **Legal basis:** Art. 6(1)(b) GDPR (performance of the contract), Art. 6(1)(c) GDPR (statutory obligations, for example tax and commercial retention periods) and Art. 6(1)(f) GDPR (our legitimate interest in fraud prevention).
 

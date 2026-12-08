@@ -135,12 +135,14 @@
                   your license key by e-mail.
                 </p>
               {{ end }}
-              {{ with .Params.eula }}
-                <p class="mt-4 text-sm">
-                  The license is granted under the
-                  <a class="underline" href="{{ . | relURL }}">End User License Agreement</a>.
-                </p>
-              {{ end }}
+              <p class="mt-4 text-sm">
+                By ordering, you agree to our
+                <a class="underline" href="{{ "terms/" | relURL }}">Terms and Conditions</a>{{ with .Params.eula }},
+                the <a class="underline" href="{{ . | relURL }}">End User License Agreement</a>{{ end }}
+                and our <a class="underline" href="{{ "refund-policy/" | relURL }}">Refund Policy</a>
+                (14-day money-back guarantee). How we and Paddle process your data is explained in our
+                <a class="underline" href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a>.
+              </p>
             </div>
           </form>
 

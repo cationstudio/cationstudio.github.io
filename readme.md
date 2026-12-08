@@ -11,8 +11,9 @@ The site is hosted on Cloudflare Pages (project `cation-studio`) and built with 
 | ------ | ----------- | --------------------------------------------------------- | ---------------------------- |
 | `main` | Production  | [cation.studio](https://cation.studio)                    | public                       |
 | `test` | Preview     | [test.cation.studio](https://test.cation.studio)          | login with a `@cation.studio` email |
+| any other branch | Preview | `https://<branch>.cation-studio.pages.dev` (branch name lowercased, `/` and other special characters replaced by `-`) | login with a `@cation.studio` email |
 
-- Every push to `main` or `test` triggers a build. Other branches are not built.
+- Every push to any branch triggers a build.
 - Preview builds are marked `noindex` (header and `robots.txt`), so search engines skip them.
 - Workflow: push to `test`, check on test.cation.studio, then merge into `main`.
 - Local build: `CF_PAGES_BRANCH=test bash scripts/cloudflare-build.sh` (or `main`).
