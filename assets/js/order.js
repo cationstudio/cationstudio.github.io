@@ -108,7 +108,7 @@
       return line !== "" || all[i - 1] !== "";
     });
     link.href =
-      "mailto:hello@cation.studio?subject=" +
+      "mailto:support@cation.studio?subject=" +
       encodeURIComponent("Article Review license") +
       "&body=" +
       encodeURIComponent(body.join("\n"));
@@ -139,7 +139,7 @@
 
   /* Paddle */
   if (!window.Paddle) {
-    showError("The payment service could not be loaded. Please reload the page or write to hello@cation.studio.");
+    showError("The payment service could not be loaded. Please reload the page or write to support@cation.studio.");
     return;
   }
   if (form.dataset.env === "sandbox") {
