@@ -28,7 +28,7 @@ VAT ID: DE369560877
 
 Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns.
 
-When you buy a Product, your purchase contract is concluded with Paddle.com Market Limited, which also handles payment, invoicing and the collection of applicable sales taxes (such as VAT). Paddle's [Buyer Terms](https://www.paddle.com/legal/invoiced-consumer-terms) apply to the purchase. These terms and conditions additionally govern your use of the Products.
+When you buy a Product, your purchase contract is concluded with Paddle (in most countries Paddle.com Market Limited, 30 Old Bailey, London EC4M 7AU, United Kingdom), which also handles payment, invoicing and the collection of applicable sales taxes (such as VAT). Paddle's [Buyer Terms](https://www.paddle.com/legal/buyer-terms) apply to the purchase. These terms and conditions additionally govern your use of the Products.
 
 ### 3. Products and prices
 

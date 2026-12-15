@@ -72,7 +72,7 @@ This website contains links to external websites, for example to the JetBrains M
 
 ### 7. Purchases via Paddle
 
-For purchases of our Products on this website we use **Paddle.com Market Limited**, Judd House, 18-29 Mora Street, London EC1V 8BT, United Kingdom ("Paddle"). Paddle acts as our reseller and Merchant of Record: it concludes the purchase contract with you, processes the payment, issues the invoice and collects applicable taxes.
+For purchases of our Products on this website we use **Paddle.com Market Limited**, 30 Old Bailey, London EC4M 7AU, United Kingdom ("Paddle"). Depending on your country, another Paddle company may act instead (for example Paddle.com Inc. for buyers in the USA); see the [Paddle Buyer Terms](https://www.paddle.com/legal/buyer-terms). Paddle acts as our reseller and Merchant of Record: it concludes the purchase contract with you, processes the payment, issues the invoice and collects applicable taxes.
 
 **Order pages:** Our order pages (for example "Buy Article Review") load the script Paddle.js from Paddle's servers (cdn.paddle.com) so that the checkout can be opened. When you open such a page, your browser therefore connects to Paddle and transmits technical data such as your IP address, browser information and the page address. Paddle may store information in your browser (for example cookies or local storage) that is necessary to run the checkout and to prevent fraud. Our other pages do not load Paddle.js. Legal basis: Art. 6(1)(b) GDPR (steps prior to entering into a contract at your request) and § 25(2) No. 2 TDDDG.
 
@@ -80,7 +80,7 @@ For purchases of our Products on this website we use **Paddle.com Market Limited
 
 **Legal basis:** Art. 6(1)(b) GDPR (performance of the contract), Art. 6(1)(c) GDPR (statutory obligations, for example tax and commercial retention periods) and Art. 6(1)(f) GDPR (our legitimate interest in fraud prevention).
 
-The United Kingdom is covered by an adequacy decision of the European Commission (Art. 45 GDPR). Paddle may use further service providers, for example payment providers, some of which may be located outside the EU/EEA. More information: [Paddle Privacy Policy](https://www.paddle.com/legal/privacy).
+The United Kingdom is covered by an adequacy decision of the European Commission (Art. 45 GDPR). Paddle may use further service providers, for example payment providers, some of which may be located outside the EU/EEA. More information: [Paddle Privacy Notice](https://www.paddle.com/legal/privacy).
 
 We keep order data that we receive from Paddle for as long as necessary to provide the Product and support, and beyond that only as long as statutory retention obligations require (generally up to 10 years under German commercial and tax law).
 

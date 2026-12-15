@@ -42,7 +42,7 @@ preloader = "" # use jpg, png, svg or gif format.
 [navigation_button]
 enable = true
 label = "Contact"
-link = "mailto:support@cation.studio"
+link = "mailto:hello@cation.studio"
 
 # search
 # search module: https://github.com/gethugothemes/hugo-modules/tree/master/search
